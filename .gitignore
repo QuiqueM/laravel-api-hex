@@ -1,0 +1,54 @@
+# Dependencias
+/vendor
+/node_modules
+
+# Entornos
+.env
+.env.*
+!.env.example
+
+# Caché y compilados
+/bootstrap/cache/*.php
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/logs
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+
+# Testing
+.phpunit.result.cache
+/.phpunit.cache
+/coverage
+
+# Base de datos SQLite local
+/database/database.sqlite
+/database/*.sqlite
+
+# IDEs y editores
+/.idea
+/.vscode
+/.zed
+/.nova
+/.cursor/
+/.codex
+.phpactor.json
+_ide_helper.php
+_ide_helper_models.php
+.php-cs-fixer.cache
+
+# Laravel específico
+/auth.json
+Homestead.json
+Homestead.yaml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
